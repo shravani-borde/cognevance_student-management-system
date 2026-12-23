@@ -1,4 +1,4 @@
-package com.cognevance.student_management;
+package com.cognevance.studentmanagement;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

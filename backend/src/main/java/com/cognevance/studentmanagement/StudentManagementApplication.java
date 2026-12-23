@@ -1,4 +1,4 @@
-package com.cognevance.student_management;
+package com.cognevance.studentmanagement;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
