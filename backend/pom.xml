@@ -9,7 +9,7 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.cognevance</groupId>
-	<artifactId>student-management</artifactId>
+	<artifactId>studentmanagement</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name/>
 	<description/>

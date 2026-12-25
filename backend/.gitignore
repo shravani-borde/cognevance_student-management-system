@@ -4,16 +4,6 @@ target/
 !**/src/main/**/target/
 !**/src/test/**/target/
 
-
-
-.idea/
-target/
-*.iml
-.env
-.env.*
-!.env.example
-application-local.properties
-
 ### STS ###
 .apt_generated
 .classpath
